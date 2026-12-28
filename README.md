@@ -18,7 +18,7 @@ Professional idiot
 - C/C++
 - Java
 - CSS
+- Lua
 
 Working at:
-- Hexagon
 - Kanvas Launcher
